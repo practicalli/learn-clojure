@@ -7,11 +7,10 @@
 # ------------------------------------------------ #
 
 # Requirements
-# - python
-# - uv
+# - python & uv (local book generation)
 # - clojure & practicalli cli config (dependency check)
 # - docker (run megalinter locally)
-# - mega-linter-runner
+# - node.js (mega-linter-runner via npx)
 # ------------------------------------------------ #
 
 # -- Makefile task config ------------------------ #
@@ -31,7 +30,7 @@ HELP-DESCRIPTION-SPACING := 24
 # Tool variables
 MEGALINTER_RUNNER := npx mega-linter-runner --flavor documentation --env "'MEGALINTER_CONFIG=.github/config/megalinter.yaml'" --env "'VALIDATE_ALL_CODEBASE=true'" --remove-container
 DOCS_SERVER := zensical serve --dev-addr localhost:7777
-OUTDATED_FILE := outdated-$(shell date +%y-%m-%d-%T).md
+DEPS_UPDATE_REPORT := deps-update-report-$(shell date +%y-%m-%d-%T).md
 # ------------------------------------------------ #
 
 # -- Code Quality -------------------------------- #
@@ -53,16 +52,16 @@ megalinter-upgrade:  ## Upgrade MegaLinter config to latest version
 	$(info -- MegaLinter Upgrade Config -------------)
 	npx mega-linter-runner@latest --upgrade
 
-dependencies-outdated: ## Report new versions of library dependencies and GitHub action
+deps-update: ## Report new versions of library dependencies and GitHub action
 	$(info -- Search for outdated libraries ---------)
-	- clojure -T:search/outdated > $(OUTDATED_FILE)
+	- clojure -T:search/outdated > $(DEPS_UPDATE_REPORT)
 
-dependencies-update: ## Update all library dependencies and GitHub action
+deps-upgrade: ## Update all library dependencies and GitHub action
 	$(info -- Search for outdated libraries ---------)
-	- clojure -T:update/dependency-versions > $(OUTDATED_FILE)
+	- clojure -T:update/dependency-versions > $(DEPS_UPDATE_REPORT)
 # ------------------------------------------------ #
 
-# --- Documentation Generation  ------------------ #
+# -- Documentation Generation -------------------- #
 docs-install:  ## Install or upgrade Zensical with Catppuccin theme plugin
 	uv tool install zensical --with catppuccin-zensical --upgrade
 
