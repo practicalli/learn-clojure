@@ -211,12 +211,12 @@ features = [
     # When sections are enabled, top-level sections are rendered as groups in
     # the sidebar for viewports above 1220px, but remain as-is on mobile.
     # https://zensical.org/docs/setup/navigation/#navigation-sections
-    "navigation.sections",
+    # "navigation.sections",
 
     # When tabs are enabled, top-level sections are rendered in a menu layer
     # below the header for viewports above 1220px, but remain as-is on mobile.
     # https://zensical.org/docs/setup/navigation/#navigation-tabs
-    # "navigation.tabs",
+    "navigation.tabs",
 
     # When sticky tabs are enabled, navigation tabs will lock below the header
     # and always remain visible when scrolling down.
@@ -280,20 +280,6 @@ scheme = "catppuccin-mocha"
 primary = "custom"
 accent = "custom"
 toggle.icon = "lucide/moon"
-toggle.name = "Switch to Macchiato"
-
-[[project.theme.palette]]
-scheme = "catppuccin-macchiato"
-primary = "custom"
-accent = "custom"
-toggle.icon = "lucide/cloud-moon"
-toggle.name = "Switch to Frappé"
-
-[[project.theme.palette]]
-scheme = "catppuccin-frappe"
-primary = "custom"
-accent = "custom"
-toggle.icon = "lucide/cloud-sun"
 toggle.name = "Switch to Latte"
 
 [[project.theme.palette]]
@@ -304,8 +290,8 @@ toggle.icon = "lucide/sun"
 toggle.name = "Switch to Mocha"
 
 [project.theme.icon]
-logo = "simple/clojure"
-repo = "simple/clojure"
+logo = "lucide/bike"
+repo = "lucide/bike"
 
 # ----------------------------------------------------------------------------
 # In the "font" subsection you can configure the fonts used. By default, fonts
@@ -317,16 +303,7 @@ repo = "simple/clojure"
 text = "Ubuntu"
 code = "Ubuntu Mono"
 
-# ----------------------------------------------------------------------------
-# In the "palette" subsection you can configure options for the color scheme.
-# You can configure different color schemes, e.g., to turn on dark mode,
-# that the user can switch between. Each color scheme can be further
-# customized.
-#
-# Read more:
-# - https://zensical.org/docs/setup/colors/
-# ----------------------------------------------------------------------------
-
+# ------------------------
 [project.theme.icon.admonition]
 
 # note = "octicons/tag-16"
@@ -361,7 +338,25 @@ quote = "fontawesome/solid/quote-left"
 # ----------------------------------------------------------------------------
 [[project.extra.social]]
 icon = "fontawesome/brands/github"
-link = "https://github.com/practicalli/clojure-cli-config"
+link = "https://github.com/practicalli/cycling"
+[[project.extra.social]]
+icon = "fontawesome/brands/strava"
+link = "https://www.strava.com/athletes/31595960"
+[[project.extra.social]]
+icon = "lucide/bike"
+link = "https://ridewithgps.com/users/1730364"
+[[project.extra.social]]
+icon = "material/web"
+link = "https://practical.li/"
+[[project.extra.social]]
+icon = "fontawesome/brands/linkedin"
+link = "https://www.linkedin.com/in/jr0cket/"
+[[project.extra.social]]
+icon = "fontawesome/brands/mastodon"
+link = "https://mastodon.social/@practicalli_johnny"
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/practicalli"
 
 # ---
 # Analytics
