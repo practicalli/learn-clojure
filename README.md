@@ -9,16 +9,7 @@
 ╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝   ╚═╝   ╚═╝ ╚═════╝╚═╝  ╚═╝╚══════╝╚══════╝╚═╝
 ```
 
-> NOTE: Ascii Art Generator: https://patorjk.com/software/taag/#p=display&f=ANSI%20Shadow&t=Practicalli%205
-
-## Book Overview
-
-A Practical introduction to software development with the Clojure programming language, using Clojure CLI and a wide range of community tools for a REPL focused workflow.
-
-The guide uses Practicalli Clojure CLI Config to provide aliases to run over 30 community tools that complement the workflow, including a REPL Reloaded workflow for a highly interactive and effective development experience.
-
-Learning Clojure syntax and how to think in a functional design is also covered with code examples and challenge that help embed these concepts.
-
+> [Ascii Art Generator](https://patorjk.com/software/taag/#p=display&f=ANSI%20Shadow&t=Practicalli%205)
 
 ## Book status
 
@@ -33,6 +24,15 @@ Learning Clojure syntax and how to think in a functional design is also covered 
 ![GitHub contributors](https://img.shields.io/github/contributors/practicalli/learn-clojure?style=for-the-badge&label=github%20contributors)
 
 
+## Book Overview
+
+A Practical introduction to software development with the Clojure programming language, using Clojure CLI and a wide range of community tools for a REPL focused workflow.
+
+The guide uses Practicalli Clojure CLI Config to provide aliases to run over 30 community tools that complement the workflow, including a REPL Reloaded workflow for a highly interactive and effective development experience.
+
+Learning Clojure syntax and how to think in a functional design is also covered with code examples and challenge that help embed these concepts.
+
+
 ## Creative commons license
 
 <div style="width:95%; margin:auto;">
@@ -40,18 +40,16 @@ Learning Clojure syntax and how to think in a functional design is also covered 
   This work is licensed under a Creative Commons Attribution 4.0 ShareAlike License (including images & stylesheets).
 </div>
 
-## Contributing
 
-Issues and pull requests are most welcome although it is the maintainers discression as to if they are applicable.  Please detail issues as much as you can.  Pull requests are simpler to work with when they are specific to a page or at most a section.  The smaller the change the quicker it is to review and merge.
+## Contributing
 
 Please read the [detailed Practicalli contributing page](https://practical.li/contributing/) before raising an issue or pull request to avoid disappointment.
 
 * [Current Issues](https://github.com/practicalli/learn-clojure/issues)
 * [Current pull requests](https://github.com/practicalli/learn-clojure/pulls)
 
-[Practicalli Clojure CLI Config](clojure/clojure-cli/practicalli-config.md) provides a user level configuration providing aliases for community tools used throughout this guide.  Issues and pull requests can also be made via its GitHub repository.
+By submitting content ideas and corrections you are agreeing they can be used in this workshop under the [Creative Commons Attribution ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/).  Attribution will be detailed via [GitHub contributors](https://github.com/practicalli/cycling/graphs/contributors).
 
-By submitting content ideas and corrections you are agreeing they can be used in any work by Practicalli under the [Creative Commons Attribution ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/).  Attribution will be detailed via [GitHub contributors](https://github.com/practicalli/clojure/graphs/contributors).
 
 ## Sponsor Practicalli
 
@@ -59,7 +57,7 @@ By submitting content ideas and corrections you are agreeing they can be used in
 
 All sponsorship funds are used to support the continued development of [Practicalli series of books and videos](https://practical.li/), although most work is done at personal cost and time.
 
-Thanks to [Cognitect](https://www.cognitect.com/), [Nubank](https://nubank.com.br/) and a wide range of other [sponsors](https://github.com/sponsors/practicalli-johnny#sponsors) for your continued support
+Thanks to my [current GitHub sponsors](https://github.com/sponsors/practicalli-johnny#sponsors) for their continued support
 
 
 ## GitHub Actions
@@ -84,7 +82,7 @@ CLI Commands are wrapped in tasks defined within the `Makefile`, providing a sim
 Clone the repository and change into the root of the project.
 
 ```shell
-git clone https://github.com/practicalli/clojure
+git clone https://github.com/practicalli/learn-clojure
 ```
 
 Install Zensical as a tool using `uv` (updating if there is a new version).
